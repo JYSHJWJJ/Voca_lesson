@@ -1,0 +1,179 @@
+{
+ "n": 22,
+ "title": "Lesson 22",
+ "book": "Voca 10000 · Words in English",
+ "words": [
+  {
+   "w": "float",
+   "p": "v",
+   "ko": "뜨다, 떠다니다",
+   "d": "to be on water without sinking",
+   "e": "Ships float on water.",
+   "f": "float"
+  },
+  {
+   "w": "wheat",
+   "p": "n",
+   "ko": "밀",
+   "d": "a grain used to make bread",
+   "e": "Wheat is one of the main ingredients used to make bread.",
+   "f": "Wheat"
+  },
+  {
+   "w": "whole",
+   "p": "n",
+   "s": 1,
+   "ko": "전체",
+   "d": "the complete amount; all together",
+   "e": "Four quarters make a whole.",
+   "f": "whole"
+  },
+  {
+   "w": "profound",
+   "p": "adj",
+   "ko": "깊은, 엄청난",
+   "d": "very great or very deep",
+   "e": "The experience had a profound influence on her.",
+   "f": "profound"
+  },
+  {
+   "w": "dictator",
+   "p": "n",
+   "ko": "독재자",
+   "d": "a ruler who has total power in a country especially one who rules the country by force",
+   "e": "Our boss is a real dictator.",
+   "f": "dictator"
+  },
+  {
+   "w": "vagrant",
+   "p": "n",
+   "ko": "떠돌이, 부랑자",
+   "d": "a wanderer who has no house",
+   "e": "They lived on the street as vagrants.",
+   "f": "vagrants"
+  },
+  {
+   "w": "recall",
+   "p": "v",
+   "s": 1,
+   "ko": "기억해 내다, 떠올리다",
+   "d": "to remember something from the past",
+   "e": "John doesn't recall exactly when he first met his wife.",
+   "f": "recall"
+  },
+  {
+   "w": "volume",
+   "p": "n",
+   "s": 1,
+   "ko": "음량, 양, (책의) 권",
+   "d": "1. the amount of sound come from a television or radio 2. the total amount of something 3. a book that is part of a set",
+   "e": "Turn down the volume! I can't hear you.",
+   "f": "volume",
+   "e2": "The volume of traffic on the roads has decreased gradually in this year."
+  },
+  {
+   "w": "residence",
+   "p": "n",
+   "s": 1,
+   "ko": "거주",
+   "d": "the state of having your home in a particular place",
+   "e": "The family applied for permanent residence in the United States.",
+   "f": "residence"
+  },
+  {
+   "w": "neglect",
+   "p": "v",
+   "ko": "소홀히 하다, 방치하다",
+   "d": "to give too little or no attention",
+   "e": "Do not neglect your duty.",
+   "f": "neglect"
+  },
+  {
+   "w": "maintain",
+   "p": "v",
+   "s": 1,
+   "ko": "유지하다",
+   "d": "to keep something in existence",
+   "e": "To maintain your health, you must exercise.",
+   "f": "maintain"
+  },
+  {
+   "w": "wangle",
+   "p": "v",
+   "ko": "(꾀를 써서) 얻어 내다",
+   "d": "to have a desire for something",
+   "e": "He wangled himself a salary increase.",
+   "f": "wangled"
+  },
+  {
+   "w": "precious",
+   "p": "adj",
+   "s": 1,
+   "ko": "귀중한, 소중한",
+   "d": "of great value, usually because it is rare",
+   "e": "His friendship is more precious to me than anything else.",
+   "f": "precious"
+  },
+  {
+   "w": "reveal",
+   "p": "v",
+   "s": 1,
+   "ko": "밝히다, 드러내다",
+   "d": "to make something that was secret known",
+   "e": "He refused to reveal any names to the police.",
+   "f": "reveal"
+  },
+  {
+   "w": "dip",
+   "p": "v",
+   "ko": "담그다, 살짝 적시다",
+   "d": "to put something into a liquid for a short time",
+   "e": "Dip the biscuit into the coffee.",
+   "f": "Dip"
+  },
+  {
+   "w": "relative",
+   "p": "n",
+   "s": 1,
+   "ko": "친척",
+   "d": "a member of your family",
+   "e": "Thomas wrote letters to his relatives all day yesterday.",
+   "f": "relatives"
+  },
+  {
+   "w": "solemn",
+   "p": "adj",
+   "ko": "엄숙한, 근엄한",
+   "d": "dignified and somber in manner or character",
+   "e": "The judge was solemn as he pronounced sentence.",
+   "f": "solemn"
+  },
+  {
+   "w": "somber",
+   "p": "adj",
+   "ko": "어두운, 침울한",
+   "d": "sad and serious or dark and without any bright colors",
+   "e": "They sat in somber silence.",
+   "f": "somber",
+   "e2": "We were all in a somber mood that night."
+  },
+  {
+   "w": "current",
+   "p": "adj",
+   "s": 1,
+   "ko": "현재의",
+   "d": "of the present time",
+   "e": "Who are the current champions?",
+   "f": "current"
+  },
+  {
+   "w": "period",
+   "p": "n",
+   "s": 1,
+   "ko": "기간",
+   "d": "an amount of time",
+   "e": "The waiting period is too long. It's boring.",
+   "f": "period"
+  }
+ ]
+}
