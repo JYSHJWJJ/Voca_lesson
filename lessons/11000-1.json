@@ -1,0 +1,179 @@
+{
+ "n": 1,
+ "title": "Lesson 1",
+ "book": "Voca 11000 · Words in English",
+ "words": [
+  {
+   "w": "primary",
+   "p": "adj",
+   "s": 1,
+   "ko": "주요한, 가장 중요한",
+   "d": "main; most important",
+   "e": "Learning all these words is my primary goal.",
+   "f": "primary"
+  },
+  {
+   "w": "gross",
+   "p": "adj",
+   "ko": "역겨운",
+   "d": "very disgusting; not good to look at, taste, or smell",
+   "e": "That soup looks gross.",
+   "f": "gross"
+  },
+  {
+   "w": "president",
+   "p": "n",
+   "s": 1,
+   "ko": "대통령",
+   "d": "the head of the government of a nation",
+   "e": "The President of the United States lives in Washington, DC.",
+   "f": "President"
+  },
+  {
+   "w": "compensation",
+   "p": "n",
+   "s": 1,
+   "ko": "보상",
+   "d": "something that you get in return for doing something; something that you get in exchange for losing something",
+   "e": "They received fair compensation for the work they did.",
+   "f": "compensation"
+  },
+  {
+   "w": "graft",
+   "p": "n",
+   "ko": "접붙이기, 접목",
+   "d": "a part of a plant that is taken off one plant and placed onto part of another plant so that the two parts will grow together and become one plant",
+   "e": "She hoped that the graft would allow the new plant to bear flowers like the old plant did.",
+   "f": "graft"
+  },
+  {
+   "w": "practice",
+   "p": "n",
+   "s": 1,
+   "ko": "연습",
+   "d": "the repeating an activity many times in order to become good at it",
+   "e": "Claude spends two hours a day at football practice.",
+   "f": "practice"
+  },
+  {
+   "w": "foggy",
+   "p": "adj",
+   "ko": "안개가 낀",
+   "d": "full of or covered by fog",
+   "e": "The accident happened on a foggy part of the road.",
+   "f": "foggy"
+  },
+  {
+   "w": "possibly",
+   "p": "adv",
+   "s": 1,
+   "ko": "아마",
+   "d": "maybe, perhaps",
+   "e": "She is possibly the tallest girl in the fourth grade.",
+   "f": "possibly"
+  },
+  {
+   "w": "bold",
+   "p": "adj",
+   "s": 1,
+   "ko": "용감한, 대담한",
+   "d": "having courage; having little or no fear; being brave",
+   "e": "The bold man jumped into the river to save the drowning child.",
+   "f": "bold"
+  },
+  {
+   "w": "mixed-up",
+   "p": "adj",
+   "ko": "혼란스러운, 헷갈리는",
+   "d": "confused, not understanding, or not thinking clearly",
+   "e": "The complicated subway map had her feeling mixed up.",
+   "f": "mixed up"
+  },
+  {
+   "w": "favorite",
+   "p": "adj",
+   "s": 1,
+   "ko": "가장 좋아하는",
+   "d": "being something a person likes more than any other things",
+   "e": "Oranges are my favorite fruit.",
+   "f": "favorite"
+  },
+  {
+   "w": "method",
+   "p": "n",
+   "s": 1,
+   "ko": "방법",
+   "d": "a regular or proven way of doing something",
+   "e": "He has his own method of making lemonade.",
+   "f": "method"
+  },
+  {
+   "w": "amuse",
+   "p": "v",
+   "ko": "즐겁게 하다, 웃기다",
+   "d": "to make someone else smile or laugh",
+   "e": "His funny stories amuse us.",
+   "f": "amuse"
+  },
+  {
+   "w": "arrow",
+   "p": "n",
+   "ko": "화살",
+   "d": "a thin stick with a sharp point on one end, which is shot from a bow",
+   "e": "The hunter shot a deer with an arrow.",
+   "f": "arrow"
+  },
+  {
+   "w": "frightened",
+   "p": "adj",
+   "s": 1,
+   "ko": "겁먹은, 무서워하는",
+   "d": "feeling afraid",
+   "e": "When she heard a loud noise in the middle of the night, she was frightened.",
+   "f": "frightened"
+  },
+  {
+   "w": "mania",
+   "p": "n",
+   "ko": "열광, ~광",
+   "d": "an extremely strong love of or enthusiasm for something",
+   "e": "My wife's love of animals has turned into a mania, and I fear our home is becoming some kind of zoo.",
+   "f": "mania"
+  },
+  {
+   "w": "found",
+   "p": "v",
+   "s": 1,
+   "ko": "설립하다, 세우다",
+   "d": "to set up or create; to make for the first time, especially a group or a building",
+   "e": "In 1857, Dr. Elizabeth Blackwell founded a hospital for women.",
+   "f": "founded"
+  },
+  {
+   "w": "madness",
+   "p": "n",
+   "ko": "광기, 미친 짓",
+   "d": "a situation where a person cannot think normally; being crazy or insane",
+   "e": "There may be a link between madness and creativity.",
+   "f": "madness"
+  },
+  {
+   "w": "loss",
+   "p": "n",
+   "s": 1,
+   "ko": "패배, 손실",
+   "d": "a time when you did not win",
+   "e": "The team was unhappy about their loss.",
+   "f": "loss"
+  },
+  {
+   "w": "link",
+   "p": "n",
+   "s": 1,
+   "ko": "(사슬의) 고리, 연결",
+   "d": "one of the rings of a chain; something that connects two things",
+   "e": "My bracelet fell off because a link in the chain broke.",
+   "f": "link"
+  }
+ ]
+}
