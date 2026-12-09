@@ -176,7 +176,7 @@ h2{font-size:17px;margin:20px 0 8px}
 </div>
 <script>
 let W=[];
-const POS={v:'동사',n:'명사',adj:'형용사'};
+const POS=new Proxy({v:'동사',n:'명사',adj:'형용사',adv:'부사',prep:'전치사',conj:'접속사',pron:'대명사',int:'감탄사'},{get:(o,k)=>o[k]||''});
 const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
 const KEYS=['①','②','③','④'];
 const MODES={

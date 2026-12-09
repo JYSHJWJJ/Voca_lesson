@@ -1,0 +1,175 @@
+{
+ "n": 2,
+ "title": "Lesson 2",
+ "book": "Voca 11000 · Words in English",
+ "words": [
+  {
+   "w": "liable",
+   "p": "adj",
+   "ko": "(법적) 책임이 있는",
+   "d": "being responsible by law",
+   "e": "You will be liable for any damage to the car.",
+   "f": "liable"
+  },
+  {
+   "w": "childhood",
+   "p": "n",
+   "ko": "어린 시절",
+   "d": "the time or state of being a child",
+   "e": "She spent her childhood in the countryside, but she has always lived in the city as an adult.",
+   "f": "childhood"
+  },
+  {
+   "w": "least",
+   "p": "adv",
+   "s": 1,
+   "ko": "가장 적게, 최소로",
+   "d": "in or to the smallest amount or degree",
+   "e": "Of all the people at work, I like him least.",
+   "f": "least"
+  },
+  {
+   "w": "regarding",
+   "p": "prep",
+   "s": 1,
+   "ko": "~에 대해, ~에 관하여",
+   "d": "having to do with; about; concerning",
+   "e": "Let's make plans regarding your visit.",
+   "f": "regarding"
+  },
+  {
+   "w": "range",
+   "p": "n",
+   "ko": "범위",
+   "d": "the difference between the highest number and lowest number",
+   "e": "In this school, the range of student ages is from five to eleven.",
+   "f": "range"
+  },
+  {
+   "w": "introduce",
+   "p": "v",
+   "s": 1,
+   "ko": "소개하다",
+   "d": "to show one person to another person for the first time, or to present a new thing",
+   "e": "Hello, Jim. May I introduce you to my wife, Nancy?",
+   "f": "introduce"
+  },
+  {
+   "w": "recipe",
+   "p": "n",
+   "ko": "요리법, 레시피",
+   "d": "a list of ingredients and instructions for cooking something",
+   "e": "This cookie recipe says to mix together one egg, a cup of sugar, and a half cup of butter.",
+   "f": "recipe"
+  },
+  {
+   "w": "extend",
+   "p": "v",
+   "s": 1,
+   "ko": "늘리다, 연장하다",
+   "d": "to make longer in size; to make something last a longer time",
+   "e": "We extended the ladder so that it would reach the top of the tree.",
+   "f": "extended"
+  },
+  {
+   "w": "insult",
+   "p": "v",
+   "ko": "모욕하다",
+   "d": "to speak to someone in a way that hurts them",
+   "e": "She insulted her friend by saying he was stupid.",
+   "f": "insulted"
+  },
+  {
+   "w": "really",
+   "p": "adv",
+   "s": 1,
+   "ko": "실제로, 정말로",
+   "d": "in fact; actually",
+   "e": "We may not look alike, but we really are brothers.",
+   "f": "really"
+  },
+  {
+   "w": "junk",
+   "p": "n",
+   "ko": "쓸모없는 물건, 잡동사니",
+   "d": "things that are not important or special",
+   "e": "I'd like to throw away some of that old junk.",
+   "f": "junk"
+  },
+  {
+   "w": "notice",
+   "p": "v",
+   "s": 1,
+   "ko": "알아차리다",
+   "d": "to become aware of something or someone; to see something",
+   "e": "I noticed that you wore a new shirt today.",
+   "f": "noticed"
+  },
+  {
+   "w": "conclusion",
+   "p": "n",
+   "ko": "결론, 결말",
+   "d": "an ending or result",
+   "e": "The conclusion of the book was a surprise.",
+   "f": "conclusion"
+  },
+  {
+   "w": "indoor",
+   "p": "adj",
+   "ko": "실내의",
+   "d": "located or happening inside a house or building",
+   "e": "There is an indoor swimming pool at the community center.",
+   "f": "indoor"
+  },
+  {
+   "w": "nerve",
+   "p": "n",
+   "ko": "신경",
+   "d": "one of the long, thin parts of the body that carries messages between the brain and other parts of the body",
+   "e": "Nerves let you feel heat and pain.",
+   "f": "Nerves"
+  },
+  {
+   "w": "foolish",
+   "p": "adj",
+   "ko": "바보 같은, 어리석은",
+   "d": "not having good sense; silly",
+   "e": "It was foolish to go out in the snow without a coat.",
+   "f": "foolish"
+  },
+  {
+   "w": "inclusive",
+   "p": "adj",
+   "s": 1,
+   "ko": "모든 것을 포함하는, 포괄적인",
+   "d": "including everything, or a large amount; comprehensive",
+   "e": "Our school has an inclusive science program.",
+   "f": "inclusive"
+  },
+  {
+   "w": "nature",
+   "p": "n",
+   "s": 1,
+   "ko": "본성, 성격",
+   "d": "the basic character or normal and personality of a person or thing",
+   "e": "It's not in her nature to be mean.",
+   "f": "nature"
+  },
+  {
+   "w": "impatient",
+   "p": "adj",
+   "ko": "참을성 없는, 조바심 내는",
+   "d": "not patient; not willing or able to wait calmly",
+   "e": "After waiting in line for twenty minutes, he became impatient.",
+   "f": "impatient"
+  },
+  {
+   "w": "annoy",
+   "p": "v",
+   "ko": "짜증 나게 하다",
+   "d": "to make someone to be angry or upset",
+   "e": "Their loud music annoyed the neighbors.",
+   "f": "annoyed"
+  }
+ ]
+}
