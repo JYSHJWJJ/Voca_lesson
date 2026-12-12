@@ -1,0 +1,179 @@
+{
+ "n": 3,
+ "title": "Lesson 3",
+ "book": "Voca 11000 · Words in English",
+ "words": [
+  {
+   "w": "custom",
+   "p": "n",
+   "ko": "관습",
+   "d": "a way of acting that is normal or accepted for a group of people",
+   "e": "Shaking hands when you meet someone is a common custom in the United States.",
+   "f": "custom"
+  },
+  {
+   "w": "purpose",
+   "p": "n",
+   "s": 1,
+   "ko": "목적",
+   "d": "the reason that something exists or happens",
+   "e": "The purpose of soap is to clean things.",
+   "f": "purpose"
+  },
+  {
+   "w": "idiot",
+   "p": "n",
+   "ko": "바보",
+   "d": "a stupid person; a fool; someone who is not smart at all",
+   "e": "When I lost my passport, I felt like such an idiot.",
+   "f": "idiot"
+  },
+  {
+   "w": "prove",
+   "p": "v",
+   "s": 1,
+   "ko": "증명하다",
+   "d": "to show to be true or correct",
+   "e": "The story did not prove that the prisoner.",
+   "f": "prove"
+  },
+  {
+   "w": "fiction",
+   "p": "n",
+   "ko": "소설, 허구",
+   "d": "writing that tells a story from an author's imagination; writing that is not true",
+   "e": "She enjoys reading about facts, but I enjoy reading fiction.",
+   "f": "fiction"
+  },
+  {
+   "w": "host",
+   "p": "n",
+   "ko": "주최자, (손님을 맞는) 주인",
+   "d": "a person who takes care of guests in a home or who greets customers in a restaurant",
+   "e": "The host served pizza and drinks at his party.",
+   "f": "host"
+  },
+  {
+   "w": "progression",
+   "p": "n",
+   "s": 1,
+   "ko": "진행, 전진",
+   "d": "the act of progressing; moving forward",
+   "e": "I can mark the snail's progression by the trail it leaves behind.",
+   "f": "progression"
+  },
+  {
+   "w": "attract",
+   "p": "v",
+   "s": 1,
+   "ko": "(사람·동물을) 끌어들이다",
+   "d": "to make people or animals want to be near",
+   "e": "The restaurant's bright colors attract many customers.",
+   "f": "attract"
+  },
+  {
+   "w": "hesitate",
+   "p": "v",
+   "s": 1,
+   "ko": "망설이다",
+   "d": "to stop or pause because you don't feel",
+   "e": "I hesitated before diving into the pool.",
+   "f": "hesitated"
+  },
+  {
+   "w": "problem",
+   "p": "n",
+   "s": 1,
+   "ko": "문제",
+   "d": "a question or situation that is difficult to understand or difficult to fix",
+   "e": "Poverty is still a problem that faces our nation.",
+   "f": "problem"
+  },
+  {
+   "w": "replay",
+   "p": "n",
+   "s": 1,
+   "ko": "다시 보기, 재생 장면",
+   "d": "the part of a video that can be watched again",
+   "e": "We watched a replay of the goal on DVD.",
+   "f": "replay"
+  },
+  {
+   "w": "semifinal",
+   "p": "n",
+   "s": 1,
+   "ko": "준결승",
+   "d": "the sports matches that are held to decide who will play in the final matches",
+   "e": "Our soccer team made it to the semifinals.",
+   "f": "semifinals"
+  },
+  {
+   "w": "zoom",
+   "p": "v",
+   "s": 1,
+   "ko": "휙 하고 지나가다",
+   "d": "to move quickly while making a low humming sound",
+   "e": "The bullets zoomed right over their heads.",
+   "f": "zoomed"
+  },
+  {
+   "w": "blizzard",
+   "p": "n",
+   "ko": "눈보라",
+   "d": "a strong storm with a lot of snow and wind",
+   "e": "We could not leave the house until the blizzard was over.",
+   "f": "blizzard"
+  },
+  {
+   "w": "boutique",
+   "p": "n",
+   "ko": "부티크, (작은) 상점",
+   "d": "a small shop, especially one that sells special gifts or fashionable clothes and accessories",
+   "e": "She wanted to buy something in the boutique downtown.",
+   "f": "boutique"
+  },
+  {
+   "w": "transportation",
+   "p": "n",
+   "s": 1,
+   "ko": "교통수단, 운송",
+   "d": "the act of moving things or people from one place to another",
+   "e": "In that country, they use buses and trains for transportation more than the use cars.",
+   "f": "transportation"
+  },
+  {
+   "w": "shift",
+   "p": "v",
+   "s": 1,
+   "ko": "옮기다, 자세를 바꾸다",
+   "d": "to move or change position",
+   "e": "The boy shifted in his chair.",
+   "f": "shifted"
+  },
+  {
+   "w": "shine",
+   "p": "v",
+   "ko": "빛나다",
+   "d": "to give off light",
+   "e": "The sun shines.",
+   "f": "shines"
+  },
+  {
+   "w": "meaningless",
+   "p": "adj",
+   "ko": "의미 없는",
+   "d": "having no real importance or value; purposeless",
+   "e": "She felt that she was spending her life doing meaningless things.",
+   "f": "meaningless"
+  },
+  {
+   "w": "trap",
+   "p": "v",
+   "s": 1,
+   "ko": "가두다, 잡다",
+   "d": "to make it so that something or someone cannot get out, leave, or move",
+   "e": "We trap spiders we find in the house and then let them go outside.",
+   "f": "trap"
+  }
+ ]
+}

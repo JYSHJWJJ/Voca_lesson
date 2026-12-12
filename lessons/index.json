@@ -6,6 +6,12 @@
    "tab": "Voca 11000",
    "lessons": [
     {
+     "id": "11000-3",
+     "n": 3,
+     "count": 20,
+     "preview": "custom, purpose, idiot, prove, fiction …"
+    },
+    {
      "id": "11000-2",
      "n": 2,
      "count": 20,
