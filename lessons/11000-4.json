@@ -1,0 +1,175 @@
+{
+ "n": 4,
+ "title": "Lesson 4",
+ "book": "Voca 11000 · Words in English",
+ "words": [
+  {
+   "w": "defend",
+   "p": "v",
+   "s": 1,
+   "ko": "지키다, 방어하다",
+   "d": "to protect from harm; to guard",
+   "e": "He defended his brother from the angry dog.",
+   "f": "defended"
+  },
+  {
+   "w": "guy",
+   "p": "n",
+   "s": 1,
+   "ko": "남자, 녀석",
+   "d": "a boy or a man",
+   "e": "What's that guy doing?",
+   "f": "guy"
+  },
+  {
+   "w": "pressure",
+   "p": "n",
+   "ko": "압력, 누르는 힘",
+   "d": "a steady pushing force on something",
+   "e": "Put pressure on a cut to make it stop bleeding.",
+   "f": "pressure"
+  },
+  {
+   "w": "goods",
+   "p": "n",
+   "s": 1,
+   "ko": "상품, 물건",
+   "d": "things to buy and sell",
+   "e": "Factories make goods, and stores sell them.",
+   "f": "goods"
+  },
+  {
+   "w": "altogether",
+   "p": "adv",
+   "s": 1,
+   "ko": "모두 합쳐, 전부",
+   "d": "including everything or everyone; the total to totally",
+   "e": "He had to pay ten dollars altogether.",
+   "f": "altogether"
+  },
+  {
+   "w": "midday",
+   "p": "n",
+   "ko": "정오, 한낮",
+   "d": "12 o'clock in the middle part of the day",
+   "e": "Lunch is usually served at midday.",
+   "f": "midday"
+  },
+  {
+   "w": "personal",
+   "p": "adj",
+   "s": 1,
+   "ko": "개인적인, 개인의",
+   "d": "belonging to only one person and often not for other people to share or see; private",
+   "e": "He took all his personal things from his desk when he quit his job.",
+   "f": "personal"
+  },
+  {
+   "w": "boastful",
+   "p": "adj",
+   "ko": "자랑하는, 뽐내는",
+   "d": "talking about yourself in a very proud way; without thinking about being polite",
+   "e": "He was always so boastful that I never believed half of what he said about himself.",
+   "f": "boastful"
+  },
+  {
+   "w": "lot",
+   "p": "det",
+   "ko": "많은 양, 많은 수",
+   "d": "a large amount or number",
+   "e": "We bought a lot of food for the party.",
+   "f": "lot"
+  },
+  {
+   "w": "list",
+   "p": "n",
+   "ko": "목록",
+   "d": "many things placed one after another in a written form, but not in sentences with meaning",
+   "e": "I made a list of everything I need to buy at the store.",
+   "f": "list"
+  },
+  {
+   "w": "appoint",
+   "p": "v",
+   "ko": "임명하다",
+   "d": "to say that someone now has a new label, job, or responsibility",
+   "e": "The mayor appointed a new police chief.",
+   "f": "appointed"
+  },
+  {
+   "w": "apron",
+   "p": "n",
+   "ko": "앞치마",
+   "d": "a piece of clothing that is worn over other clothing on the front of the body to keep you from getting dirty",
+   "e": "He always wears an apron when he cooks at the barbecue.",
+   "f": "apron"
+  },
+  {
+   "w": "council",
+   "p": "n",
+   "ko": "의회, 위원회",
+   "d": "a group of people chosen to make decisions about or give advice to a larger group of people",
+   "e": "The city council recommended that the city roads be fixed.",
+   "f": "council"
+  },
+  {
+   "w": "lick",
+   "p": "v",
+   "ko": "핥다",
+   "d": "to move the tongue over or on something",
+   "e": "He licked the stamp before putting it on the envelope.",
+   "f": "licked"
+  },
+  {
+   "w": "formal",
+   "p": "adj",
+   "s": 1,
+   "ko": "격식을 차린, 공식적인",
+   "d": "following official or important rules and standards of behavior; official",
+   "e": "He needed a new suit for the formal event.",
+   "f": "formal"
+  },
+  {
+   "w": "lecture",
+   "p": "n",
+   "ko": "강의, 강연",
+   "d": "a talk given in front of an audience",
+   "e": "The professor gave a lecture to his class.",
+   "f": "lecture"
+  },
+  {
+   "w": "landlord",
+   "p": "n",
+   "ko": "집주인",
+   "d": "a man or woman who rents property to others",
+   "e": "The landlord promised to fix the broken window in our apartment soon.",
+   "f": "landlord"
+  },
+  {
+   "w": "invent",
+   "p": "v",
+   "s": 1,
+   "ko": "발명하다",
+   "d": "to think of and make something that has never been made by anyone ever before",
+   "e": "Do you know who invented television?",
+   "f": "invented"
+  },
+  {
+   "w": "reasonably",
+   "p": "adv",
+   "s": 1,
+   "ko": "꽤, 상당히",
+   "d": "to a level that is fairly good but not very good",
+   "e": "She seems reasonably happy in her new school.",
+   "f": "reasonably"
+  },
+  {
+   "w": "insect",
+   "p": "n",
+   "ko": "곤충",
+   "d": "any small creature with six legs that has a body with three parts",
+   "e": "One reason spiders are not insects is that spiders have eight legs, not six.",
+   "f": "insects"
+  }
+ ]
+}
