@@ -6,6 +6,12 @@
    "tab": "Voca 11000",
    "lessons": [
     {
+     "id": "11000-5",
+     "n": 5,
+     "count": 20,
+     "preview": "hint, argue, feed, hazard, principle …"
+    },
+    {
      "id": "11000-4",
      "n": 4,
      "count": 20,

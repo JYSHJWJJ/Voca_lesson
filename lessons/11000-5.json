@@ -1,0 +1,177 @@
+{
+ "n": 5,
+ "title": "Lesson 5",
+ "book": "Voca 11000 · Words in English",
+ "words": [
+  {
+   "w": "hint",
+   "p": "n",
+   "s": 1,
+   "ko": "힌트, 암시",
+   "d": "a sign or suggestion that is not made in a direct way",
+   "e": "Give me a hint about where to look.",
+   "f": "hint"
+  },
+  {
+   "w": "argue",
+   "p": "v",
+   "s": 1,
+   "ko": "말다툼하다, 언쟁하다",
+   "d": "to speak angrily to somebody because you disagree with them",
+   "e": "The children argued over which game to play.",
+   "f": "argued"
+  },
+  {
+   "w": "feed",
+   "p": "v",
+   "s": 1,
+   "ko": "먹이를 주다, 먹이다",
+   "d": "to provide food for or give food to someone or something",
+   "e": "Did you feed the dog this morning?",
+   "f": "feed"
+  },
+  {
+   "w": "hazard",
+   "p": "n",
+   "ko": "위험 (요소)",
+   "d": "a thing that causes danger a risk",
+   "e": "There were many hazards on the steep mountain trail.",
+   "f": "hazards"
+  },
+  {
+   "w": "principle",
+   "p": "n",
+   "s": 1,
+   "ko": "원칙",
+   "d": "a basic law or belief on which action or behavior is based",
+   "e": "Our country's laws are based on the principles of liberty and justice for all.",
+   "f": "principles"
+  },
+  {
+   "w": "attend",
+   "p": "v",
+   "s": 1,
+   "ko": "다니다, 참석하다",
+   "d": "to go regularly to a place for some particular reason; to go to a special event",
+   "e": "The law says that children must attend school.",
+   "f": "attend"
+  },
+  {
+   "w": "prevent",
+   "p": "v",
+   "s": 1,
+   "ko": "막다, 예방하다",
+   "d": "to stop from happening",
+   "e": "Washing your hands can help prevent you from getting sick.",
+   "f": "prevent"
+  },
+  {
+   "w": "glare",
+   "p": "v",
+   "ko": "눈부시게 빛나다",
+   "d": "to give off a very bright light or shine",
+   "e": "The sunlight glared off the cars on the street.",
+   "f": "glared"
+  },
+  {
+   "w": "popular",
+   "p": "adj",
+   "s": 1,
+   "ko": "인기 있는",
+   "d": "liked or enjoyed by many people",
+   "e": "She is popular at school.",
+   "f": "popular"
+  },
+  {
+   "w": "gaze",
+   "p": "v",
+   "ko": "가만히 바라보다, 응시하다",
+   "d": "to look steadily",
+   "e": "He gazed into my eyes.",
+   "f": "gazed"
+  },
+  {
+   "w": "obey",
+   "p": "v",
+   "s": 1,
+   "ko": "따르다, 복종하다",
+   "d": "to do what someone tells you to do",
+   "e": "The soldier obeyed the officer's orders.",
+   "f": "obeyed"
+  },
+  {
+   "w": "galaxy",
+   "p": "n",
+   "ko": "은하",
+   "d": "a large system of stars in outer space",
+   "e": "A telescope helps us see other galaxies from Earth.",
+   "f": "galaxies"
+  },
+  {
+   "w": "midwife",
+   "p": "n",
+   "ko": "조산사",
+   "d": "a person who is trained to help women during childbirth",
+   "e": "The midwife will help make sure the new baby arrives safely.",
+   "f": "midwife"
+  },
+  {
+   "w": "mark",
+   "p": "v",
+   "s": 1,
+   "ko": "표시하다, 자국을 남기다",
+   "d": "to put a spot, line, or other shape on",
+   "e": "Barbara marked the front door with her dirty hands.",
+   "f": "marked"
+  },
+  {
+   "w": "freckle",
+   "p": "n",
+   "ko": "주근깨",
+   "d": "a light brown dot or mark in the skin, often brought out by exposure to sunlight",
+   "e": "He gets freckles all over his face in the summer.",
+   "f": "freckles"
+  },
+  {
+   "w": "boast",
+   "p": "v",
+   "ko": "자랑하다",
+   "d": "to talk with too much pride; brag",
+   "e": "She boasts about her musical talent whenever she has a chance.",
+   "f": "boasts"
+  },
+  {
+   "w": "fate",
+   "p": "n",
+   "ko": "운명",
+   "d": "the events that happen in someone's life which they cannot control",
+   "e": "His fate was to get married and have five children.",
+   "f": "fate"
+  },
+  {
+   "w": "lonely",
+   "p": "adj",
+   "ko": "외로운",
+   "d": "without company; alone",
+   "e": "If you feel lonely, call a friend.",
+   "f": "lonely"
+  },
+  {
+   "w": "arrange",
+   "p": "v",
+   "s": 1,
+   "ko": "정리하다, 배열하다",
+   "d": "to put in an order",
+   "e": "Joe arranged his books by author.",
+   "f": "arranged"
+  },
+  {
+   "w": "cheat",
+   "p": "v",
+   "ko": "속이다, 부정행위를 하다",
+   "d": "to act in a way that is not honest in order to get something from someone",
+   "e": "He cheated on English exam to get a good grade.",
+   "f": "cheated"
+  }
+ ]
+}
