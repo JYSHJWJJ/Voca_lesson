@@ -1,0 +1,180 @@
+{
+ "n": 7,
+ "title": "Lesson 7",
+ "book": "Voca 11000 · Words in English",
+ "words": [
+  {
+   "w": "faith",
+   "p": "n",
+   "s": 1,
+   "ko": "믿음, 신뢰",
+   "d": "trust or confidence",
+   "e": "I have faith that I will do well on the test.",
+   "f": "faith"
+  },
+  {
+   "w": "leisure",
+   "p": "n",
+   "ko": "여가",
+   "d": "freedom from work; free time",
+   "e": "She does not have much leisure time since she started her new job.",
+   "f": "leisure"
+  },
+  {
+   "w": "lap",
+   "p": "n",
+   "ko": "무릎 (앉았을 때 허리부터 무릎까지)",
+   "d": "the front of the body from the waist to the knees when you are sitting",
+   "e": "She held the baby on her lap.",
+   "f": "lap"
+  },
+  {
+   "w": "core",
+   "p": "n",
+   "s": 1,
+   "ko": "중심, 핵심",
+   "d": "the center of something",
+   "e": "The core of the earth is extremely hot.",
+   "f": "core"
+  },
+  {
+   "w": "reconstruct",
+   "p": "v",
+   "ko": "재건하다, 다시 만들다",
+   "d": "to make over or to construct again",
+   "e": "The doctor reconstructed his knee after the accident.",
+   "f": "reconstructed"
+  },
+  {
+   "w": "interest",
+   "p": "n",
+   "s": 1,
+   "ko": "관심, 흥미",
+   "d": "the desire to learn about or know about something",
+   "e": "The teacher took an interest in his student's work.",
+   "f": "interest"
+  },
+  {
+   "w": "receive",
+   "p": "v",
+   "s": 1,
+   "ko": "받다",
+   "d": "to get or accept",
+   "e": "He received many cards while he was in the hospital.",
+   "f": "received"
+  },
+  {
+   "w": "inspect",
+   "p": "v",
+   "s": 1,
+   "ko": "점검하다, 검사하다",
+   "d": "to look at with care in order to find any problems",
+   "e": "He inspected the machines to make sure they were safe.",
+   "f": "inspected"
+  },
+  {
+   "w": "crush",
+   "p": "v",
+   "ko": "찌그러뜨리다, 으스러뜨리다",
+   "d": "to press something so hard that it is damaged or it loses its shape",
+   "e": "You must crush the box before you recycle it.",
+   "f": "crush"
+  },
+  {
+   "w": "reach",
+   "p": "v",
+   "s": 1,
+   "ko": "(손을 뻗어) 닿다",
+   "d": "to touch or take hold of something by stretching out part of the body toward it",
+   "e": "Can you reach the glass on the top shelf?",
+   "f": "reach"
+  },
+  {
+   "w": "fit",
+   "p": "v",
+   "s": 1,
+   "ko": "(크기·모양이) 맞다",
+   "d": "to be the right shape and size for someone or something",
+   "e": "Does the shirt fit him?",
+   "f": "fit"
+  },
+  {
+   "w": "belief",
+   "p": "n",
+   "s": 1,
+   "ko": "믿음, 신념",
+   "d": "a strong feeling that something or somebody exists or is true",
+   "e": "My teacher has a belief that all children can learn.",
+   "f": "belief"
+  },
+  {
+   "w": "incredible",
+   "p": "adj",
+   "ko": "믿을 수 없는, 놀라운",
+   "d": "difficult or impossible to believe",
+   "e": "Her story about a monster under her bed was incredible.",
+   "f": "incredible"
+  },
+  {
+   "w": "negotiate",
+   "p": "v",
+   "s": 1,
+   "ko": "협상하다",
+   "d": "to try to come to an agreement with another person or group",
+   "e": "We negotiated with the dealer before we agreed on a price.",
+   "f": "negotiated"
+  },
+  {
+   "w": "inability",
+   "p": "n",
+   "ko": "~할 수 없음, 무능력",
+   "d": "lack of ability or power to do something",
+   "e": "Her inability to read kept her from getting a good job.",
+   "f": "inability"
+  },
+  {
+   "w": "nasty",
+   "p": "adj",
+   "ko": "고약한, 끔찍한",
+   "d": "very bad to look at, smell, or taste",
+   "e": "Rotten eggs have a nasty smell.",
+   "f": "nasty"
+  },
+  {
+   "w": "illness",
+   "p": "n",
+   "s": 1,
+   "ko": "병, 아픔",
+   "d": "the state of being physically or mentally sick",
+   "e": "She missed a day of work because of illness.",
+   "f": "illness"
+  },
+  {
+   "w": "provoke",
+   "p": "v",
+   "s": 1,
+   "ko": "화나게 하다, 자극하다",
+   "d": "to make angry or annoy on purpose",
+   "e": "Her speech provoked the audience.",
+   "f": "provoked"
+  },
+  {
+   "w": "property",
+   "p": "n",
+   "s": 1,
+   "ko": "재산, 소유물",
+   "d": "all of one's possessions taken as a whole, or a part of those possessions",
+   "e": "The poor man's property included some clothing and little else.",
+   "f": "property"
+  },
+  {
+   "w": "compulsory",
+   "p": "adj",
+   "s": 1,
+   "ko": "의무적인, 필수의",
+   "d": "that must be done because of a law or rule; necessary",
+   "e": "This test is compulsory for graduation.",
+   "f": "compulsory"
+  }
+ ]
+}

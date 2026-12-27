@@ -1,0 +1,175 @@
+{
+ "n": 6,
+ "title": "Lesson 6",
+ "book": "Voca 11000 · Words in English",
+ "words": [
+  {
+   "w": "process",
+   "p": "n",
+   "s": 1,
+   "ko": "과정",
+   "d": "a series of things that are done in order to achieve a particular result",
+   "e": "We are learning the process of baking bread.",
+   "f": "process"
+  },
+  {
+   "w": "heal",
+   "p": "v",
+   "s": 1,
+   "ko": "낫다, 치유되다",
+   "d": "to become healthy again",
+   "e": "Her broken leg healed in about a month.",
+   "f": "healed"
+  },
+  {
+   "w": "cartoonist",
+   "p": "n",
+   "ko": "만화가",
+   "d": "one who draws cartoons",
+   "e": "He was an American cartoonist and writer.",
+   "f": "cartoonist"
+  },
+  {
+   "w": "prison",
+   "p": "n",
+   "ko": "감옥",
+   "d": "a locked building for holding and punishing people who have broken the law",
+   "e": "He was sent to prison for five years.",
+   "f": "prison"
+  },
+  {
+   "w": "hairy",
+   "p": "adj",
+   "ko": "털이 많은",
+   "d": "covered with or having a lot of hair",
+   "e": "My dad has a hairy chest.",
+   "f": "hairy"
+  },
+  {
+   "w": "greedy",
+   "p": "adj",
+   "ko": "욕심 많은",
+   "d": "having a very strong desire for more money or things",
+   "e": "All the ads for toys can make kids greedy.",
+   "f": "greedy"
+  },
+  {
+   "w": "prepare",
+   "p": "v",
+   "s": 1,
+   "ko": "준비하다",
+   "d": "to make ready",
+   "e": "He prepared his house for guests by cleaning.",
+   "f": "prepared"
+  },
+  {
+   "w": "attack",
+   "p": "v",
+   "s": 1,
+   "ko": "공격하다",
+   "d": "to use violence to try to hurt somebody",
+   "e": "The army attacked the enemy.",
+   "f": "attacked"
+  },
+  {
+   "w": "poverty",
+   "p": "n",
+   "ko": "가난, 빈곤",
+   "d": "the condition of being poor; a lack of money",
+   "e": "Many people live in poverty in the United States.",
+   "f": "poverty"
+  },
+  {
+   "w": "glide",
+   "p": "v",
+   "ko": "미끄러지듯 움직이다",
+   "d": "to move smoothly and without effort",
+   "e": "The hawk glided through the air.",
+   "f": "glided"
+  },
+  {
+   "w": "population",
+   "p": "n",
+   "ko": "인구",
+   "d": "the total number of people living in a country, city, or other area",
+   "e": "New York City has a population of more than eight million.",
+   "f": "population"
+  },
+  {
+   "w": "debate",
+   "p": "v",
+   "ko": "토론하다",
+   "d": "to discuss the different sides of a subject or issue",
+   "e": "We debated whether it was fair to make students take swimming lessons.",
+   "f": "debated"
+  },
+  {
+   "w": "gender",
+   "p": "n",
+   "s": 1,
+   "ko": "성별",
+   "d": "the fact of being male or female",
+   "e": "It is against the law to discriminate against someone because of their gender.",
+   "f": "gender"
+  },
+  {
+   "w": "own",
+   "p": "adj",
+   "s": 1,
+   "ko": "자신의",
+   "d": "belonging to oneself or itself alone",
+   "e": "My son bought his car with his own money.",
+   "f": "own"
+  },
+  {
+   "w": "gallery",
+   "p": "n",
+   "ko": "미술관, 화랑",
+   "d": "a building used to display or sell art",
+   "e": "He was proud to see his paintings hung in a gallery.",
+   "f": "gallery"
+  },
+  {
+   "w": "migrate",
+   "p": "v",
+   "ko": "이주하다, 이동하다",
+   "d": "to move from one region into another",
+   "e": "Their grandparents migrated from Ohio to Florida.",
+   "f": "migrated"
+  },
+  {
+   "w": "function",
+   "p": "n",
+   "s": 1,
+   "ko": "기능, 역할",
+   "d": "the purpose for which an object or a person is used",
+   "e": "The function of a police officer is to keep the peace.",
+   "f": "function"
+  },
+  {
+   "w": "married",
+   "p": "adj",
+   "s": 1,
+   "ko": "결혼한",
+   "d": "having a partner in marriage",
+   "e": "My oldest brother is married and has two children.",
+   "f": "married"
+  },
+  {
+   "w": "civic",
+   "p": "adj",
+   "ko": "시민의",
+   "d": "having to do with being a citizen",
+   "e": "It is your civic responsibility to obey the law.",
+   "f": "civic"
+  },
+  {
+   "w": "freeze",
+   "p": "v",
+   "ko": "얼다, 얼리다",
+   "d": "to make into ice or to become solid from cold temperatures",
+   "e": "Rivers and lakes often freeze in the winter.",
+   "f": "freeze"
+  }
+ ]
+}
